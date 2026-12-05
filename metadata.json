@@ -1,0 +1,6 @@
+{
+  "name": "Isra University, Islamabad Campus",
+  "description": "Official-style modern academic portal for Isra University, Islamabad Campus featuring academic programs, departments, admissions information, campus facilities, gallery, news, and interactive campus map.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
